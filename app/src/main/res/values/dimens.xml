@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tailles de texte -->
+    <dimen name="text_display">24sp</dimen>
+    <dimen name="text_headline">20sp</dimen>
+    <dimen name="text_title">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_label">12sp</dimen>
+    <dimen name="text_caption">10sp</dimen>
+
+    <!-- Tailles spécifiques -->
+    <dimen name="text_nombre">56sp</dimen>
+    <dimen name="text_resultat">30sp</dimen>
+    <dimen name="text_calcul">20sp</dimen>
+    <dimen name="text_operation">28sp</dimen>
+
+    <!-- Espacements -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <!-- Paddings -->
+    <dimen name="padding_small">4dp</dimen>
+    <dimen name="padding_medium">8dp</dimen>
+    <dimen name="padding_large">16dp</dimen>
+
+    <!-- Dimensions des composants -->
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_corner_radius">2dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_corner_radius">10dp</dimen>
+    <dimen name="chip_height">40dp</dimen>
+    <dimen name="chip_corner_radius">9dp</dimen>
+
+    <!-- Dimensions des boutons d'opération -->
+    <dimen name="op_button_size">64dp</dimen>
+    <dimen name="nombre_chip_height">80dp</dimen>
+
+    <!-- Dimensions de la barre de progression -->
+    <dimen name="progress_height">8dp</dimen>
+
+    <!-- Icônes -->
+    <dimen name="icon_small">20dp</dimen>
+    <dimen name="icon_medium">24dp</dimen>
+    <dimen name="icon_large">32dp</dimen>
+</resources>

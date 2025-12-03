@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="primary">#3F51B5</color>
+    <color name="primary_dark">#303F9F</color>
+    <color name="accent">#FF4081</color>
+
+    <!-- Couleurs des boutons d'opération -->
+    <color name="btn_addition">#4CAF50</color>
+    <color name="btn_soustraction">#FF9800</color>
+    <color name="btn_multiplication">#2196F3</color>
+    <color name="btn_generer">#9C27B0</color>
+
+    <!-- Couleurs de texte -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Couleurs de fond -->
+    <color name="background">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+</resources>

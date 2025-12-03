@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvNombre1" type="id" />
+    <item name="tvNombre2" type="id" />
+    <item name="tvTitre" type="id" />
+    <item name="btnAddition" type="id" />
+    <item name="btnSoustraction" type="id" />
+    <item name="btnMultiplication" type="id" />
+    <item name="tvResultat" type="id" />
+    <item name="btnGenerer" type="id" />
+</resources>

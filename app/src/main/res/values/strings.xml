@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">MathQuiz Pro</string>
+
+    <!-- Titres et labels -->
+    <string name="titre_principal">Math Quiz Pro</string>
+    <string name="trouve_operation">Trouvez l\'opération !</string>
+    <string name="nombres_donnes">Nombres disponibles :</string>
+    <string name="resultat_cible">Résultat à obtenir :</string>
+    <string name="votre_calcul">Votre calcul :</string>
+    <string name="historique">Historique</string>
+    <string name="statistiques">Statistiques</string>
+
+    <!-- Boutons -->
+    <string name="btn_valider">Valider</string>
+    <string name="btn_nouveau">Nouveau Défi</string>
+    <string name="btn_solution">Voir Solution</string>
+    <string name="btn_effacer">Effacer</string>
+    <string name="btn_retour">Retour</string>
+
+    <!-- Opérations -->
+    <string name="op_addition">+</string>
+    <string name="op_soustraction">-</string>
+    <string name="op_multiplication">×</string>
+    <string name="op_division">÷</string>
+    <string name="op_parenthese_ouv">(</string>
+    <string name="op_parenthese_ferm">)</string>
+
+    <!-- Niveaux -->
+    <string name="niveau_facile">Facile</string>
+    <string name="niveau_moyen">Moyen</string>
+    <string name="niveau_difficile">Difficile</string>
+    <string name="niveau_expert">Expert</string>
+
+    <!-- Messages -->
+    <string name="bravo">Bravo ! 🎉</string>
+    <string name="dommage">Dommage, réessayez !</string>
+    <string name="correct">Correct !</string>
+    <string name="incorrect">Incorrect</string>
+    <string name="calcul_invalide">Calcul invalide</string>
+    <string name="utiliser_tous_nombres">Utilisez tous les nombres !</string>
+
+    <!-- Stats -->
+    <string name="score_actuel">Score : %1$d</string>
+    <string name="combo">Combo : x%1$d</string>
+    <string name="taux_reussite">Taux de réussite : %1$d%%</string>
+    <string name="temps_moyen">Temps moyen : %1$ds</string>
+    <string name="meilleur_combo">Meilleur combo : x%1$d</string>
+    <string name="niveau_de_difficult">Niveau de difficulté</string>
+</resources>
